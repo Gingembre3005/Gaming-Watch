@@ -6,13 +6,15 @@
 //screen stuff
 #define  screenWidth 128
 #define  screenHeight 64
-#define  oledReset 1
+#define  oledReset -1
 #define  oledAddress 0x3c
 
 int selection = 0;
 int resetmenu = 1;
 int gameMode = 0;
+int gameOver = 0;
 
+int threshold_calibrated = 50; //calibrate with you board/pad
 
 //Pong variables
 int ballX = 64;
@@ -34,7 +36,7 @@ Adafruit_SSD1306 screen(
 int interpret(int GPIO){ //apparently touchRead doesn't return 0 or 1 so we have to convert
 int value = touchRead(GPIO);
 
-if (value > 50){
+if (value > threshold_calibrated){
 
   return 1;
 }else{
@@ -89,7 +91,7 @@ void scrollmenu(){
 
 void MenuSelect(){
 
-  if (selection == 1  interpret(3) == 1){
+  if (selection == 1 && interpret(3) == 1){
     gameMode = 1;
   };
 
@@ -117,11 +119,11 @@ void PongBot(){
 void PongPlayer(){
 
   if (interpret(1) == 1) {
-    playerY -= 2;
+    playerY -= 1;
   };
 
   if (interpret(2) == 1){
-    playerY += 2;
+    playerY += 1;
   };
 
   if (playerY < 7.5){
@@ -136,29 +138,89 @@ void PongPlayer(){
 void Pong(){
 screen.clearDisplay();
 
+if (gameOver == 1){
+
+  screen.setTextSize(1);
+  screen.setCursor(30,25);
+  screen.println("You lost!");
+
+  screen.setCursor(20,40);
+  screen.println("Touch to return");
+
+  screen.display();
+
+  if (interpret(3) == 1){
+
+    gameMode = 0;
+    gameOver=0;
+
+    ballX = 64;
+    ballY = 32;
+
+    ballSpeedX = 1;
+    ballSpeedY = 1;
+
+    playerY = 25;
+    botY = 25;
+  }
+  return;
+}
+
+if (gameOver == 2){
+
+  screen.setTextSize(1);
+  screen.setCursor(30,25);
+  screen.println("You won!");
+
+  screen.setCursor(20,40);
+  screen.println("Touch to return");
+
+  screen.display();
+
+  if (interpret(3) == 1){
+    gameMode = 0;
+    gameOver = 0;
+
+    ballX = 64;
+    ballY = 32;
+
+    ballSpeedX = 1;
+    ballSpeedY = 1;
+
+    playerY = 25;
+    botY = 25;
+
+  }
+  return;
+}
+
 PongPlayer();
 PongBot();
 
 ballX += ballSpeedX;
 ballY += ballSpeedY;
 
-if (ballY <= 0 || ballY >= 63){
- ballSpeedY = -ballSpeedY;
+if ( ballY >= 61){
+  ballY = 61;
+ ballSpeedY = -abs(ballSpeedY);
 };
 
-if (ballX <= 0 && (playerY-7.5)<ballY && ballY<(playerY+7.5) ){
-  ballSpeedX = -ballSpeedX; 
+if (ballY <= 0 ){
+  ballY = 0;
+  ballSpeedY = abs(ballSpeedY);
+};
+
+if (ballSpeedX < 0 && ballX <= 7 && ballX +3 >=4 && (playerY-7.5)<=ballY +3  && ballY<=(playerY+7.5) ){
+  ballSpeedX = abs(ballSpeedX); 
 }else if (ballX <= 0){
-  screen.setCursor(0,20);
-  screen.println("  You lost...");
+  gameOver = 1;
 };
 
-if (ballX >= 125 && (botY-7.5)<ballY && ballY<(botY+7.5)){
-  ballSpeedX = -ballSpeedX;
+if (ballSpeedX > 0 && ballX +3 >= 120 && ballX <= 123 && (botY-7.5)<=ballY+3 && ballY<=(botY+7.5)){
+  ballSpeedX = -abs(ballSpeedX);
 
 }else if (ballX >= 125){
-  screen.setCursor(0,20);
-  screen.println("  You won!!");
+  gameOver = 2;
 };
 
 screen.fillRect(ballX, ballY, 3,3,SSD1306_WHITE);
@@ -167,12 +229,13 @@ screen.fillRect(4, playerY-7.5,4,15, SSD1306_WHITE);
 screen.fillRect(120 , botY-7.5, 4,15, SSD1306_WHITE);
 
 screen.display();
+delay(20);
 }
 
 
 
 void setup(){
-Wire.begin(7,8);
+Wire.begin(6,7);
 screen.begin(SSD1306_SWITCHCAPVCC, 0x3C);
 
 DrawMenu(0);
