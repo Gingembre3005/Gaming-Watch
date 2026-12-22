@@ -29,10 +29,7 @@ I made the code very modular and open for further changes like adding new games.
 
 ## Pictures of a 3D model of the watch:
 
-![MY Project](pictures/Overview.png)
 
-
-![My Project](pictures/zoomed.png)
 
 
 ## What I learned:
