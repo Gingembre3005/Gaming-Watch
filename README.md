@@ -25,7 +25,7 @@ I made the code very modular and open for further changes like adding new games.
 
 ## Schematic picture:
 
-
+![My Project](pictures/Schematics.png)
 
 ## Pictures of a 3D model of the watch:
 
