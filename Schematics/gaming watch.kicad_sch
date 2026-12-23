@@ -268,318 +268,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Screw_Terminal_01x04"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Screw_Terminal_01x04"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "screw terminal"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Screw_Terminal_01x04_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 2.8702) (xy 0.3302 2.032)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.5334 -4.7498) (xy 0.3302 -5.588)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 3.048) (xy 0.508 2.2098)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 0.508) (xy 0.508 -0.3302)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.3556 -4.572) (xy 0.508 -5.4102)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 0)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -2.54)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -5.08)
-					(radius 0.635)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Battery_Cell"
 			(pin_numbers
 				(hide yes)
@@ -1279,10 +967,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 152.4 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "696d8a9e-37dd-407e-afab-c90d6a2e137a")
+	)
+	(junction
+		(at 63.5 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87e41881-44e4-478b-b512-d374ba104930")
+	)
+	(junction
+		(at 63.5 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d885cd62-41bb-449e-8099-40389852fa06")
 	)
 	(no_connect
-		(at 101.6 111.76)
-		(uuid "03243d5c-5147-49aa-bfd9-914a77b80e5a")
+		(at 143.51 111.76)
+		(uuid "024124df-71ba-418d-bb4d-230c43b80be7")
+	)
+	(no_connect
+		(at 143.51 115.57)
+		(uuid "24102e59-ca48-4515-bbc2-31a7fc9eb6bb")
 	)
 	(no_connect
 		(at 143.51 107.95)
@@ -1295,6 +1169,10 @@
 	(no_connect
 		(at 124.46 80.01)
 		(uuid "5c9aed71-f3fb-40c6-98b3-6225e897754a")
+	)
+	(no_connect
+		(at 101.6 104.14)
+		(uuid "74026b40-d605-4390-9bdd-10140ef5b866")
 	)
 	(no_connect
 		(at 128.27 80.01)
@@ -1317,16 +1195,32 @@
 		(uuid "b8f6e5c9-da5a-45a5-9e28-9fbe6b5638a1")
 	)
 	(no_connect
-		(at 101.6 107.95)
-		(uuid "bfa3b5d3-3648-48e9-8d77-e4050e4aa273")
-	)
-	(no_connect
 		(at 120.65 80.01)
 		(uuid "c31284aa-9488-4efd-9b42-f409dd2a4208")
 	)
 	(no_connect
 		(at 132.08 80.01)
 		(uuid "f240095f-4768-4f75-bd28-9604c577ca8c")
+	)
+	(wire
+		(pts
+			(xy 95.25 110.49) (xy 101.6 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd2d52d-1c21-49a8-b8ca-88b5b67553c0")
+	)
+	(wire
+		(pts
+			(xy 63.5 74.93) (xy 152.4 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e201897-1035-478d-a195-07f70152949a")
 	)
 	(wire
 		(pts
@@ -1340,6 +1234,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 110.49) (xy 101.6 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c463433-25d5-4268-95a1-52f056e03177")
+	)
+	(wire
+		(pts
 			(xy 124.46 124.46) (xy 124.46 130.81)
 		)
 		(stroke
@@ -1350,6 +1254,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 105.41) (xy 100.33 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35b0a852-ff15-4cea-bafe-1c7c358fa6fc")
+	)
+	(wire
+		(pts
 			(xy 127 130.81) (xy 127 147.32)
 		)
 		(stroke
@@ -1357,16 +1271,6 @@
 			(type default)
 		)
 		(uuid "360f0191-90fb-44fc-8bcd-a9551c12ac95")
-	)
-	(wire
-		(pts
-			(xy 83.82 102.87) (xy 97.79 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "368fe48b-dea4-4cef-844c-8f7e8c7735bb")
 	)
 	(wire
 		(pts
@@ -1390,13 +1294,23 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 107.95) (xy 147.32 115.57)
+			(xy 147.32 107.95) (xy 147.32 153.67)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "39f63bb2-e279-4e53-ab41-4897ce666785")
+	)
+	(wire
+		(pts
+			(xy 73.66 102.87) (xy 73.66 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "424eda1d-d321-449c-9d63-10fb04536f4a")
 	)
 	(wire
 		(pts
@@ -1420,6 +1334,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 153.67) (xy 97.79 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7edd06f0-09ad-4fbf-bc91-8e3827b3f60c")
+	)
+	(wire
+		(pts
 			(xy 152.4 113.03) (xy 152.4 96.52)
 		)
 		(stroke
@@ -1440,33 +1364,43 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 106.68) (xy 99.06 107.95)
+			(xy 146.05 156.21) (xy 95.25 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8569e75c-78cb-4ee9-9259-8d44136609fb")
+		(uuid "8354407a-aa03-46c6-9b47-dbde35cdf1c9")
 	)
 	(wire
 		(pts
-			(xy 147.32 115.57) (xy 143.51 115.57)
+			(xy 97.79 111.76) (xy 101.6 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "86db8405-2bb2-4d19-9efd-e9d9656ac788")
+		(uuid "8e7e68e3-d329-4b4e-aa43-f516254f4344")
 	)
 	(wire
 		(pts
-			(xy 83.82 105.41) (xy 100.33 105.41)
+			(xy 83.82 86.36) (xy 83.82 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a5272542-da39-49f7-8bd4-c6aedd64ae68")
+		(uuid "a05ace8b-7868-4d3b-9c62-b623cde24460")
+	)
+	(wire
+		(pts
+			(xy 152.4 74.93) (xy 152.4 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a29fa564-9ee1-4e6b-82b8-382c705b552b")
 	)
 	(wire
 		(pts
@@ -1480,17 +1414,27 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 107.95) (xy 99.06 107.95)
+			(xy 97.79 153.67) (xy 97.79 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b84cc047-c011-485f-b2d2-1ae527b54af4")
+		(uuid "b63f69c7-eb31-42c8-a562-67caa05acded")
 	)
 	(wire
 		(pts
-			(xy 146.05 105.41) (xy 146.05 111.76)
+			(xy 63.5 105.41) (xy 63.5 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba90d757-a11f-4194-b511-97f72139fe62")
+	)
+	(wire
+		(pts
+			(xy 146.05 105.41) (xy 146.05 156.21)
 		)
 		(stroke
 			(width 0)
@@ -1500,13 +1444,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 104.14) (xy 101.6 106.68)
+			(xy 63.5 96.52) (xy 63.5 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5de2e2a-650f-42a4-b914-eca20812b336")
+		(uuid "c8df646d-75cc-431c-b4e4-0406852691fe")
 	)
 	(wire
 		(pts
@@ -1527,6 +1471,26 @@
 			(type default)
 		)
 		(uuid "cd521268-2ced-4446-8126-47fe8cd1c1ce")
+	)
+	(wire
+		(pts
+			(xy 63.5 86.36) (xy 63.5 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce672f03-413d-4ee2-821d-1f71fe50605a")
+	)
+	(wire
+		(pts
+			(xy 73.66 102.87) (xy 97.79 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebec196-4353-4a03-b906-c420576332a8")
 	)
 	(wire
 		(pts
@@ -1570,6 +1534,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 156.21) (xy 95.25 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4342dcb-182f-4fb3-a903-348fa8475b98")
+	)
+	(wire
+		(pts
 			(xy 97.79 96.52) (xy 97.79 102.87)
 		)
 		(stroke
@@ -1580,23 +1554,13 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 106.68) (xy 99.06 106.68)
+			(xy 73.66 86.36) (xy 83.82 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eac72ebc-da30-4cd0-9cb4-6f107a2d2f25")
-	)
-	(wire
-		(pts
-			(xy 146.05 111.76) (xy 143.51 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee198f82-2d12-478c-83ee-1a3e45fe9d91")
+		(uuid "e88a7ea1-dc6a-45c6-a9ad-c4f58110f621")
 	)
 	(wire
 		(pts
@@ -1765,6 +1729,166 @@
 			(project "gaming watch"
 				(path "/4cf578ab-9038-44a3-b263-95d4c7f982f4"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 68.58 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "096bbc4a-7dde-4be9-a948-9d88c63e9b1a")
+		(property "Reference" "SW2"
+			(at 68.58 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 68.58 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
+			(at 68.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 68.58 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "090f05b9-720f-42fc-b04b-9b826f42693b")
+		)
+		(pin "2"
+			(uuid "c3dcbc0b-88fe-4812-818c-f25e809cc584")
+		)
+		(instances
+			(project "gaming watch"
+				(path "/4cf578ab-9038-44a3-b263-95d4c7f982f4"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 68.58 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7154001f-bbb3-4aa1-9f32-54788f863b54")
+		(property "Reference" "SW1"
+			(at 68.58 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 68.58 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
+			(at 68.58 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 68.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "417a0748-1b48-414b-be86-e5d6e07c7c89")
+		)
+		(pin "2"
+			(uuid "0398ba79-72cd-4658-b5c6-cfb59b0f5861")
+		)
+		(instances
+			(project "gaming watch"
+				(path "/4cf578ab-9038-44a3-b263-95d4c7f982f4"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -1972,8 +2096,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 78.74 105.41 180)
+		(lib_id "Switch:SW_Push")
+		(at 68.58 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1982,9 +2106,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f601aae4-de19-40b8-996a-77700cfc2370")
-		(property "Reference" "J3"
-			(at 78.74 93.98 0)
+		(uuid "f7a34866-d306-4937-a017-3abeb80520f0")
+		(property "Reference" "SW3"
+			(at 68.58 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1993,8 +2117,8 @@
 				)
 			)
 		)
-		(property "Value" "Screw Buttons"
-			(at 78.74 96.52 0)
+		(property "Value" "SW_Push"
+			(at 68.58 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2003,8 +2127,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
-			(at 78.74 105.41 0)
+		(property "Footprint" "Button_Switch_THT:SW_NKK_GW12LJP"
+			(at 68.58 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2015,7 +2139,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 105.41 0)
+			(at 68.58 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2025,8 +2149,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 78.74 105.41 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 68.58 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2037,21 +2161,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "b698cd4e-4817-4ff2-baf3-915d21d5f9f1")
-		)
-		(pin "3"
-			(uuid "5a93b002-5c41-49af-9560-d5535b0beb55")
-		)
-		(pin "4"
-			(uuid "f4c901be-cc24-462f-b3e8-401a294c9fdd")
+			(uuid "528e1907-0350-42c9-9b2b-bad2b2bc4454")
 		)
 		(pin "2"
-			(uuid "293b8a3a-7c5e-4a2d-b5c0-c0905b36263f")
+			(uuid "9a47d11b-a9f7-40a3-a0bc-637722bfba58")
 		)
 		(instances
 			(project "gaming watch"
 				(path "/4cf578ab-9038-44a3-b263-95d4c7f982f4"
-					(reference "J3")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
