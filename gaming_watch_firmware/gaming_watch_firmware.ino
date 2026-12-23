@@ -9,6 +9,10 @@
 #define  oledReset -1
 #define  oledAddress 0x3c
 
+#define BUTTON_UP 2
+#define BUTTON_DOWN 3
+#define BUTTON_SELECT 4
+
 int selection = 0;
 int resetmenu = 1;
 int gameMode = 0;
@@ -33,15 +37,8 @@ Adafruit_SSD1306 screen(
   oledReset
 );
 
-int interpret(int GPIO){ //apparently touchRead doesn't return 0 or 1 so we have to convert
-int value = touchRead(GPIO);
-
-if (value > threshold_calibrated){
-
-  return 1;
-}else{
-  return 0;
-}
+int interpret(int GPIO){ 
+ return digitalRead(GPIO) == LOW ? 1 :0;
 
 }
 
@@ -68,16 +65,16 @@ screen.display();
 
 void scrollmenu(){
   if(resetmenu == 1){
-    if(interpret(1) == 1){
+    if(interpret(BUTTON_UP) == 1){
       selection += 1;
       resetmenu = 0;
     };
-    if(interpret(2) == 1){
+    if(interpret(BUTTON_DOWN) == 1){
       selection -= 1;
       resetmenu = 0;
     };
   };
-  if(resetmenu == 0 && interpret(1) == 0 && interpret(2) ==0){
+  if(resetmenu == 0 && interpret(BUTTON_UP) == 0 && interpret(BUTTON_DOWN) ==0){
     resetmenu =1;
   };
   if (selection > 1){
@@ -91,7 +88,7 @@ void scrollmenu(){
 
 void MenuSelect(){
 
-  if (selection == 1 && interpret(3) == 1){
+  if (selection == 1 && interpret(BUTTON_SELECT) == 1){
     gameMode = 1;
   };
 
@@ -118,11 +115,11 @@ void PongBot(){
 
 void PongPlayer(){
 
-  if (interpret(1) == 1) {
+  if (interpret(BUTTON_UP) == 1) {
     playerY -= 1;
   };
 
-  if (interpret(2) == 1){
+  if (interpret(BUTTON_DOWN) == 1){
     playerY += 1;
   };
 
@@ -149,7 +146,7 @@ if (gameOver == 1){
 
   screen.display();
 
-  if (interpret(3) == 1){
+  if (interpret(BUTTON_SELECT) == 1){
 
     gameMode = 0;
     gameOver=0;
@@ -177,7 +174,7 @@ if (gameOver == 2){
 
   screen.display();
 
-  if (interpret(3) == 1){
+  if (interpret(BUTTON_SELECT) == 1){
     gameMode = 0;
     gameOver = 0;
 
@@ -235,10 +232,15 @@ delay(20);
 
 
 void setup(){
-Wire.begin(6,7);
-screen.begin(SSD1306_SWITCHCAPVCC, 0x3C);
 
-DrawMenu(0);
+  pinMode(BUTTON_UP, INPUT_PULLUP);
+  pinMode(BUTTON_DOWN, INPUT_PULLUP);
+  pinMode(BUTTON_SELECT, INPUT_PULLUP);
+
+  Wire.begin(6,7);
+  screen.begin(SSD1306_SWITCHCAPVCC, oledAddress);
+
+  DrawMenu(0);
 
 
 }
