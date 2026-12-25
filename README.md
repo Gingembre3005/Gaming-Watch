@@ -8,7 +8,7 @@ There are not a lot of electronic components. It is very simple.
 ## Build description:
 
 I tried to keep the watch as compact as possible. 
-The watch uses buttons as a way for the user to interact with the object. 
+The watch uses buttons as a way for the user to interact with the object. They are used to browse the menu and also to play the game.  
 I won't be 3D printing any parts. The frame will be made out of wood. The "board" to hold the screen and keys in place will be regular wood and the rest of the frame with multiple toothpicks. The 3D model is also here as blueprint, so I have an idea of how to build the watch. 
 
 ## OnShape model link:
